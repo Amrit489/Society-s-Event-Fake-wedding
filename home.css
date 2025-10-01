@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Poppins:wght@400;600&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: linear-gradient(to right, #fffaf0, #ffe4e1); 
+    color: #3b1c1c;
+    font-family: 'Poppins';
+    line-height: 1.7;
+    padding: 20px;
+}
+
+
+header {
+    text-align: center;
+    background: #800000; 
+    color: #FFD700; 
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-family: 'Cinzel Decorative';
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: #FFD700; 
+    text-decoration: none;
+    margin: 0 12px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    transition: background 0.3s;
+    font-weight: 600;
+}
+
+nav a:hover, nav a.active {
+    background: #FFD700;
+    color: #800000;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+    font-family: 'Cinzel Decorative';
+    color: #800000;
+    margin: 25px 0 15px;
+    font-size: 1.8rem;
+}
+
+#intro {
+    background: #fff8f0;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 900px;
+    margin: 0 auto 25px auto;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+    font-size: 1.05rem;
+    text-align: justify;
+    border-left: 5px solid #FFD700;
+}
+
+#tagline {
+    text-align: center;
+    font-size: 1.3rem;
+    font-family: 'Cinzel Decorative';
+    color: #b22222;
+    margin-bottom: 20px;
+}
+
+
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 18px;
+}
+
+main {
+    margin: 20px auto;
+    max-width: 950px;
+}
+
+h3 {
+    font-family: 'Cinzel Decorative';
+    color: #800000;
+    margin-bottom: 15px;
+    font-size: 1.7rem;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    font-weight: bold;
+    margin: 18px 0 8px;
+    color: #8B0000;
+    font-size: 1.3rem;
+    font-family: 'Cinzel Decorative';
+}
+
+dl {
+    margin-left: 20px;
+    margin-bottom: 20px;
+    background: #fffaf0;
+    padding: 18px;
+    border-left: 6px solid #b22222;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+dt {
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #d2691e;
+    font-size: 1.1rem;
+}
+
+dd {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+#Top{
+    text-align: center;
+    margin-top: 20px;
+    background: #800000; 
+    color: #FFD700; 
+    border-radius: 15px;
+
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+    background: #800000;
+    color: #FFD700;
+    border-radius: 12px;
+    font-family: 'Cinzel Decorative', cursive;
+}
